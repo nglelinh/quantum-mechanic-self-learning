@@ -64,3 +64,5 @@ yarn-error.log*
 # Python bytecode
 __pycache__/
 *.pyc
+manim/reels/media/
+/tmp/vo_*

@@ -1,40 +1,24 @@
 ---
 layout: post
-title: "reference"
-chapter: "26"
+title: Tài liệu Tham khảo — Cơ Học Lượng Tử
+chapter: reference
 order: 1
-owner: "Your Name"
+owner: Nguyễn Lê Linh
 ---
 
-# References and Resources
+Danh mục học liệu chuẩn được trích dẫn xuyên suốt khóa học:
 
-This page contains references and resources for the course. Add your own references as needed.
-
-## Textbooks
-
-1. Author, A. (Year). *[Book Title](https://example.com)*. Publisher.
-2. Author, B. (Year). *[Another Book Title](https://example.com)*. Publisher.
-
-## Online Courses and Lectures
-
-3. Instructor, C. (Year). *[Course Title](https://example.com)*.
-4. University. *[Lecture Series](https://example.com)*.
-
-## Papers and Articles
-
-5. Author, D. et al. (Year). *[Paper Title](https://example.com)*. Journal Name, Vol. X, pp. XXX-XXX.
-6. Author, E. (Year). *[Article Title](https://example.com)*.
-
-## Online Resources
-
-7. Wikipedia. *[Topic Name](https://en.wikipedia.org/wiki/Topic)*.
-8. Documentation. *[Tool/Library Name](https://example.com)*.
-
-## Additional Materials
-
-9. Author, F. (Year). *[Tutorial/Guide Title](https://example.com)*.
-10. Organization. *[Resource Name](https://example.com)*.
-
----
-
-**Note**: Replace these placeholder references with actual references relevant to your course content.
+1. **Giáo trình nền tảng & Bài giảng đại học**
+   - C. L. Tang, [*Fundamentals of Quantum Mechanics (Excerpt Ch. 1–2)*](https://assets.cambridge.org/97805218/29526/excerpt/9780521829526_excerpt.pdf), Cambridge University Press.
+   - MIT OpenCourseWare 8.04: [*Quantum Physics I (Spring 2013 — Allan Adams)*](https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2013/) và [*Spring 2016 — Barton Zwiebach*](https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/).
+   - Leonard Susskind, [*Quantum Mechanics — The Theoretical Minimum (Stanford)*](https://theoreticalminimum.com/courses/quantum-mechanics/2012/winter).
+   - OpenStax, [*University Physics Volume 3 — Section 7.2 Heisenberg Uncertainty Principle*](https://www.theexpertta.com/book-files/OpenStaxUniversityPhysicsVol3/UP3_7.2.%20The%20Heisenberg%20Uncertainty%20Principle_pg315-318.pdf).
+2. **Thông tin lượng tử & Mô phỏng trực quan**
+   - MITx 8.370.1x/2x/3x (Isaac Chuang & Peter Shor), [*Lộ trình Quantum Information Science trên OpenER*](https://opener.com.vn/courses/quantum-information-science).
+   - University of St Andrews, [*QuVis: Quantum Mechanics Visualization Project*](https://www.st-andrews.ac.uk/physics/quvis/).
+3. **Lịch sử & Ứng dụng công nghệ lượng tử**
+   - Daniel F. Styer (Oberlin College), [*A Brief History of Quantum Mechanics*](https://www2.oberlin.edu/physics/dstyer/StrangeQM/history.html).
+   - Caltech Science Exchange, [*How Are Quantum Phenomena Used in Technology Today?*](https://scienceexchange.caltech.edu/topics/quantum-science-explained/quantum-technology).
+   - McKinsey & Company (June 2025), [*The Year of Quantum: From concept to reality in 2025*](https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-year-of-quantum-from-concept-to-reality-in-2025).
+   - Live Science, [*Quantum mechanics: Definitions, axioms, and key concepts*](https://www.livescience.com/33816-quantum-mechanics-explanation.html).
+   - ScienceABC, [*What Is The Observer Effect In Quantum Mechanics?*](https://www.scienceabc.com/pure-sciences/observer-effect-quantum-mechanics.html).
