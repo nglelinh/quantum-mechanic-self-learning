@@ -3,7 +3,6 @@ layout: post
 title: 05-01-01 Ma trận Mật độ, Sửa lỗi Lượng tử & Mật mã BB84
 chapter: '05'
 order: 1
-owner: Nguyễn Lê Linh
 lang: vi
 categories:
 - chapter05

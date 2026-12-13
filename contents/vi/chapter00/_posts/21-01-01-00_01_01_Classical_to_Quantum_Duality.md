@@ -3,7 +3,6 @@ layout: post
 title: 00-01-01 Từ Cơ học Cổ điển tới Lượng tử & Thí nghiệm Hai Khe
 chapter: '00'
 order: 1
-owner: Nguyễn Lê Linh
 lang: vi
 categories:
 - chapter00

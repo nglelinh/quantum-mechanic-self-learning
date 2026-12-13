@@ -3,7 +3,6 @@ layout: post
 title: 01-01-02 The Heisenberg Uncertainty Principle & Fourier Wave Packets
 chapter: '01'
 order: 2
-owner: Nguyễn Lê Linh
 lang: en
 categories:
 - chapter01

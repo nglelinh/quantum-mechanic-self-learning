@@ -3,7 +3,6 @@ layout: post
 title: 03-01-01 Spin-1/2, Ma trận Pauli, Qubit & Quả cầu Bloch
 chapter: '03'
 order: 1
-owner: Nguyễn Lê Linh
 lang: vi
 categories:
 - chapter03

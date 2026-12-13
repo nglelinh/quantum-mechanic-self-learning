@@ -3,7 +3,6 @@ layout: post
 title: Giới thiệu Khóa học Cơ Học Lượng Tử Tự Học
 chapter: home
 order: 0
-owner: Nguyễn Lê Linh
 ---
 
 **Cơ Học Lượng Tử Tự Học** là khóa học mở song ngữ Việt–Anh được biên soạn theo phong cách giảng dạy gợi mở, chặt chẽ về toán–lý và gắn liền với mô phỏng tương tác trực tiếp trên trình duyệt cùng chuỗi video Manim 9:16 có thuyết minh tiếng Việt.

@@ -3,7 +3,6 @@ layout: post
 title: 04-01-01 Quantum Teleportation, Superdense Coding & Deutsch-Jozsa
 chapter: '04'
 order: 1
-owner: Nguyễn Lê Linh
 lang: en
 categories:
 - chapter04

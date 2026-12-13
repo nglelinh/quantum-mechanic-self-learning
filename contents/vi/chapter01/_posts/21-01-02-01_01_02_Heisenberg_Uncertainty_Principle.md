@@ -3,7 +3,6 @@ layout: post
 title: 01-01-02 Nguyên lý Bất định Heisenberg & Gói sóng Fourier
 chapter: '01'
 order: 2
-owner: Nguyễn Lê Linh
 lang: vi
 categories:
 - chapter01

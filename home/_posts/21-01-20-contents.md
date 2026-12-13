@@ -3,7 +3,6 @@ layout: post
 title: Mục lục & Lộ trình Khóa học
 chapter: home
 order: 1
-owner: Nguyễn Lê Linh
 ---
 
 Khóa học gồm **6 chương — 12 bài học chuyên sâu**, mỗi bài đều có **Bản đồ kiến thức nền**, **Khung giải thích từng bước**, **Ví dụ tính tay kiểm chứng được**, **Phòng thí nghiệm tương tác HTML5** và **Bài tập tự luyện có lời giải ẩn** (kèm 4 video Manim 9:16 tiếng Việt ở các chủ đề nền tảng).

@@ -3,7 +3,6 @@ layout: post
 title: 02-01-02 Quantum Tunneling & The Quantum Harmonic Oscillator
 chapter: '02'
 order: 2
-owner: Nguyễn Lê Linh
 lang: en
 categories:
 - chapter02

@@ -3,7 +3,6 @@ layout: post
 title: 02-01-01 Phương trình Schrödinger & Hạt trong Giếng Thế Vô Hạn 1D
 chapter: '02'
 order: 1
-owner: Nguyễn Lê Linh
 lang: vi
 categories:
 - chapter02

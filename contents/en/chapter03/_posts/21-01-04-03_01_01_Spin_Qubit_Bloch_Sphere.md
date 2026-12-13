@@ -3,7 +3,6 @@ layout: post
 title: 03-01-01 Spin-1/2, Pauli Matrices, Qubits & The Bloch Sphere
 chapter: '03'
 order: 1
-owner: Nguyễn Lê Linh
 lang: en
 categories:
 - chapter03

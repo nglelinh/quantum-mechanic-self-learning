@@ -3,7 +3,6 @@ layout: post
 title: Tài liệu Tham khảo — Cơ Học Lượng Tử
 chapter: reference
 order: 1
-owner: Nguyễn Lê Linh
 ---
 
 Danh mục học liệu chuẩn được trích dẫn xuyên suốt khóa học:

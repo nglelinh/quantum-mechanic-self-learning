@@ -3,7 +3,6 @@ layout: post
 title: 01-01-01 Five Postulates of Quantum Mechanics & The Born Rule
 chapter: '01'
 order: 1
-owner: Nguyễn Lê Linh
 lang: en
 categories:
 - chapter01

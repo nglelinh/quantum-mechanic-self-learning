@@ -3,7 +3,6 @@ layout: post
 title: 03-01-02 Quantum Entanglement, EPR Paradox & The CHSH Game
 chapter: '03'
 order: 2
-owner: Nguyễn Lê Linh
 lang: en
 categories:
 - chapter03

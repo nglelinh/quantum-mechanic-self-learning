@@ -1,9 +1,8 @@
 ---
 layout: post
-title: 05-01-02 21st-Century Quantum Technologies: Semiconductors, Lasers, MRI & 2025+
+title: "05-01-02 21st-Century Quantum Technologies: Semiconductors, Lasers, MRI & 2025+"
 chapter: '05'
 order: 2
-owner: Nguyễn Lê Linh
 lang: en
 categories:
 - chapter05

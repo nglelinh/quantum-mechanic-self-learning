@@ -3,7 +3,6 @@ layout: post
 title: 00-01-01 Classical to Quantum Mechanics & Double-Slit Duality
 chapter: '00'
 order: 1
-owner: Nguyễn Lê Linh
 lang: en
 categories:
 - chapter00

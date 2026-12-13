@@ -3,7 +3,6 @@ layout: post
 title: 04-01-02 Quantum Fourier Transform, Shor's & Grover's Algorithms
 chapter: '04'
 order: 2
-owner: Nguyễn Lê Linh
 lang: en
 categories:
 - chapter04

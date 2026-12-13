@@ -3,7 +3,6 @@ layout: post
 title: 02-01-02 Hiệu ứng Đường hầm Lượng tử & Dao động tử Điều hòa
 chapter: '02'
 order: 2
-owner: Nguyễn Lê Linh
 lang: vi
 categories:
 - chapter02

@@ -3,7 +3,6 @@ layout: post
 title: 04-01-02 Biến đổi Fourier Lượng tử (QFT), Shor & Grover
 chapter: '04'
 order: 2
-owner: Nguyễn Lê Linh
 lang: vi
 categories:
 - chapter04

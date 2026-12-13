@@ -3,7 +3,6 @@ layout: post
 title: 05-01-01 Density Matrices, Quantum Error Correction & BB84 QKD
 chapter: '05'
 order: 1
-owner: Nguyễn Lê Linh
 lang: en
 categories:
 - chapter05

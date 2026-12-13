@@ -3,7 +3,6 @@ layout: post
 title: 00-01-02 Không gian Hilbert, Ký hiệu Bra–Ket Dirac & Toán tử Hermite
 chapter: '00'
 order: 2
-owner: Nguyễn Lê Linh
 lang: vi
 categories:
 - chapter00

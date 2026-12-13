@@ -1,9 +1,8 @@
 ---
 layout: post
-title: 05-01-02 Công nghệ Lượng tử Thế kỷ 21: Bán dẫn, Laser, MRI & Hệ sinh thái 2025+
+title: "05-01-02 Công nghệ Lượng tử Thế kỷ 21: Bán dẫn, Laser, MRI & Hệ sinh thái 2025+"
 chapter: '05'
 order: 2
-owner: Nguyễn Lê Linh
 lang: vi
 categories:
 - chapter05

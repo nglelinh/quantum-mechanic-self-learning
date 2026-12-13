@@ -3,7 +3,6 @@ layout: post
 title: 03-01-02 Vướng víu Lượng tử, Nghịch lý EPR & Trò chơi CHSH
 chapter: '03'
 order: 2
-owner: Nguyễn Lê Linh
 lang: vi
 categories:
 - chapter03

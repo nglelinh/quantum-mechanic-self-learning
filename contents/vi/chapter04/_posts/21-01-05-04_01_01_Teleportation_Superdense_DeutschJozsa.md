@@ -3,7 +3,6 @@ layout: post
 title: 04-01-01 Viễn tải Lượng tử, Mã hóa Siêu đặc & Deutsch–Jozsa
 chapter: '04'
 order: 1
-owner: Nguyễn Lê Linh
 lang: vi
 categories:
 - chapter04

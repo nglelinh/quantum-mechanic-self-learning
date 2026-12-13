@@ -3,7 +3,6 @@ layout: post
 title: 01-01-01 Năm Tiên đề Cơ học Lượng tử & Quy tắc Born
 chapter: '01'
 order: 1
-owner: Nguyễn Lê Linh
 lang: vi
 categories:
 - chapter01

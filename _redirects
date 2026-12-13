@@ -1,0 +1,4 @@
+# Cloudflare Pages static redirects (served by the CDN, no Pages Function runs).
+# Old GitHub Pages address https://nglelinh.github.io/quantum-mechanic-self-learning/ -> same page at the domain root.
+/quantum-mechanic-self-learning/*  /:splat  301
+/quantum-mechanic-self-learning  /  301

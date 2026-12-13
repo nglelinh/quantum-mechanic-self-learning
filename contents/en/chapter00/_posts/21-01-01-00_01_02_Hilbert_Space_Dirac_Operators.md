@@ -3,7 +3,6 @@ layout: post
 title: 00-01-02 Hilbert Space, Dirac Bra-Ket Notation & Hermitian Operators
 chapter: '00'
 order: 2
-owner: Nguyễn Lê Linh
 lang: en
 categories:
 - chapter00

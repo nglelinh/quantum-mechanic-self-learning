@@ -3,7 +3,6 @@ layout: post
 title: 02-01-01 The Schrödinger Equation & 1D Infinite Square Well
 chapter: '02'
 order: 1
-owner: Nguyễn Lê Linh
 lang: en
 categories:
 - chapter02
