@@ -21,7 +21,7 @@ Video dài khoảng 43 giây (thuyết minh tiếng Việt): vì sao electron b�
 
 ## 1. Bản đồ kiến thức nền
 
-Để bước từ thế giới vĩ mô của Newton sang thế giới vi mô của nguyên tử, bài học này nối ba trụ cột:
+Để bước từ thế giới vĩ mô của Newton sang thế giới vi mô của nguyên tử, bài học này nối ba phần chính:
 
 1. **Khủng hoảng Vật lý Cổ điển cuối thế kỷ 19:** Điện động lực học Maxwell và cơ học Newton dự đoán sai hoàn toàn phổ bức xạ vật đen (*thảm họa tử ngoại*) và không giải thích được vì sao ánh sáng đỏ dù cực mạnh vẫn không bật nổi electron khỏi kim loại (*hiệu ứng quang điện*).
 2. **Lượng tử hoá & Lưỡng tính Sóng–Hạt:** Max Planck (1900) đề xuất năng lượng phát xạ rời rạc $E = h\nu$; Albert Einstein (1905) giải thích quang điện bằng hạt ánh sáng (*photon*); Louis de Broglie (1924) mở rộng sang mọi hạt vật chất với bước sóng $\lambda = h/p$.
@@ -29,7 +29,7 @@ Video dài khoảng 43 giây (thuyết minh tiếng Việt): vì sao electron b�
 
 ## 2. Khung giải thích (nên đọc chậm)
 
-### 2.1. Khác biệt cốt lõi giữa Newton và Cơ học Lượng tử
+### 2.1. Khác biệt chính giữa Newton và Cơ học Lượng tử
 
 Trong cơ học cổ điển một chiều, biết vị trí $x(0)$, vận tốc $v(0)$ và lực $F(x) = -dV/dx$, phương trình Newton $m\ddot{x} = F$ xác định duy nhất quỹ đạo $x(t)$ ở mọi thời điểm. Nhưng ở thang nguyên tử ($\sim 10^{-10}\text{ m}$), thực nghiệm chỉ cho kết quả mang bản chất thống kê trên một tập hợp (*ensemble*) các hạt được chuẩn bị giống hệt nhau.
 

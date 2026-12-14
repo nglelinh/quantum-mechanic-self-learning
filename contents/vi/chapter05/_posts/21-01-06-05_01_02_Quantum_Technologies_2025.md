@@ -21,8 +21,8 @@ Tổng hợp trực tiếp từ [Caltech Science Exchange](https://scienceexchan
 3. **Chụp cộng hưởng từ MRI:** Dùng từ trường mạnh căn chỉnh **spin của proton Hydro** trong nước và mô cơ thể, rồi phát xung sóng vô tuyến để đo tín hiệu hồi phục spin, tái tạo ảnh giải phẫu không xâm lấn.
 4. **Đồng hồ Nguyên tử &amp; GPS:** Khóa tần số vi sóng theo bước nhảy mức năng lượng nguyên tử (sai số chỉ ~1 giây trong 100 triệu năm; tiêu biểu là *NASA Deep Space Atomic Clock*).
 
-### 1.2. Thế hệ Công nghệ Lượng tử 2.0 (Ba trụ cột tăng trưởng 2025–2035)
-Theo [McKinsey Quantum Technology Monitor 2025](https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-year-of-quantum-from-concept-to-reality-in-2025), tổng thị trường 3 trụ cột dự báo đạt tới **97 tỷ USD vào năm 2035**:
+### 1.2. Thế hệ Công nghệ Lượng tử 2.0 (Ba phần chính tăng trưởng 2025–2035)
+Theo [McKinsey Quantum Technology Monitor 2025](https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-year-of-quantum-from-concept-to-reality-in-2025), tổng thị trường 3 phần chính dự báo đạt tới **97 tỷ USD vào năm 2035**:
 - **Tính toán Lượng tử (Quantum Computing — 28–72 tỷ USD):** Chuyển dịch từ tăng số qubit vật lý sang **ổn định hóa &amp; sửa lỗi lượng tử** (dấu mốc chip Google Willow 105 qubit cuối 2024, mảng nguyên tử trung hòa QuEra).
 - **Truyền thông Lượng tử (Quantum Communication — 11–15 tỷ USD):** Phân phối khóa lượng tử QKD và **Mật mã Hậu Lượng tử (PQC)** chuẩn bị cho Q-Day.
 - **Cảm biến Lượng tử (Quantum Sensing — 7–10 tỷ USD):** Từ kế lượng tử định vị không cần GPS (Q-CTRL, SandboxAQ AQNav), kính hiển vi kim cương kiểm lỗi bán dẫn.
