@@ -14,7 +14,7 @@ lesson_type: required
 ### Video ngắn: Phương trình Schrödinger và Giếng thế Vô hạn 1D
 
 <div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/schrodinger-well.mp4"></video>
+<video controls playsinline preload="none" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/schrodinger-well.mp4"></video>
 </div>
 
 Video dài khoảng 36 giây (thuyết minh tiếng Việt): phương trình Schrödinger, điều kiện biên tạo sóng dừng lượng tử hóa E_n = n² E_1 và tính tay xác suất tìm hạt ở nửa giữa giếng bằng 81,8%.

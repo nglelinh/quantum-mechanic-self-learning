@@ -14,7 +14,7 @@ lesson_type: required
 ### Video ngắn: Qubit, Quả cầu Bloch và Cổng Lượng tử
 
 <div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/bloch-sphere-qubit.mp4"></video>
+<video controls playsinline preload="none" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/bloch-sphere-qubit.mp4"></video>
 </div>
 
 Video dài khoảng 33 giây (thuyết minh tiếng Việt): biểu diễn trạng thái qubit trên quả cầu Bloch, trực quan hóa chuỗi cổng H → Z → H = X như các phép quay 3D và ý nghĩa tính unita.

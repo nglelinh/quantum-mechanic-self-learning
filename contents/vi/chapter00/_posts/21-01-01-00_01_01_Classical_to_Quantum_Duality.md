@@ -14,7 +14,7 @@ lesson_type: required
 ### Video ngắn: Thí nghiệm Hai Khe và Lưỡng tính Sóng–Hạt
 
 <div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/double-slit-duality.mp4"></video>
+<video controls playsinline preload="none" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/double-slit-duality.mp4"></video>
 </div>
 
 Video dài khoảng 43 giây (thuyết minh tiếng Việt): vì sao electron bắn từng hạt vẫn tạo vân giao thoa, quy tắc cộng biên độ phức, tác động của máy dò khe và ví dụ bước sóng de Broglie của electron 100 eV.

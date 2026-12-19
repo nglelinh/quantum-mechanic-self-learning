@@ -14,7 +14,7 @@ lesson_type: required
 ### Video ngắn: Nguyên lý Bất định Heisenberg và Gói sóng Fourier
 
 <div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/heisenberg-uncertainty.mp4"></video>
+<video controls playsinline preload="none" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/heisenberg-uncertainty.mp4"></video>
 </div>
 
 Video dài khoảng 38 giây (thuyết minh tiếng Việt): bản chất đối ngẫu Fourier của bất đẳng thức Δx·Δp ≥ ħ/2, so sánh electron với quả bóng bowling 6 kg và lý do nguyên tử Hydro không sụp đổ.

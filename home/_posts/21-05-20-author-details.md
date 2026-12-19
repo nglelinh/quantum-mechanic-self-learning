@@ -15,7 +15,6 @@ hidden: true
 
 **Position**: [Your Title]  
 **Institution**: [Your Institution]  
-**Email**: your.email@example.com  
 **Website**: [https://your-website.com](https://your-website.com)  
 **LinkedIn**: [Your LinkedIn Profile](https://linkedin.com/in/yourprofile)
 
@@ -42,14 +41,12 @@ hidden: true
 ### [Co-Author Name 1]
 
 **Role**: [Teaching Assistant / Co-Instructor]  
-**Email**: coauthor1@example.com
 
 Brief bio and contributions to the course.
 
 ### [Co-Author Name 2]
 
 **Role**: [Teaching Assistant / Co-Instructor]  
-**Email**: coauthor2@example.com
 
 Brief bio and contributions to the course.
 
@@ -64,6 +61,5 @@ This course was developed over [time period] with the goal of [course goals]. Th
 ## Contact
 
 For questions about the course content, please contact:
-- **General inquiries**: your.email@example.com
-- **Technical issues**: Open an issue on [GitHub](https://github.com/your-username/your-repo-name)
+- **Technical issues**: Open an issue on the course repository
 - **Collaboration opportunities**: [Contact form or email]
